@@ -1,0 +1,23 @@
+{
+  "name": "zn-smart-email-sender",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZN Synergies Smart Email Sender: individual bulk email sending through the Gmail API",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w client && npm run build -w server",
+    "start": "npm run start -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "test": "npm run test -w server",
+    "hash-password": "npm run hash-password -w server --",
+    "generate-secrets": "node scripts/generate-secrets.mjs",
+    "doctor": "npm run doctor -w server"
+  }
+}

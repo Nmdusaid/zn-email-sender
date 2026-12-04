@@ -1,0 +1,10 @@
+// Offline test harness only: maps "express" to test/shim/express.ts when the real package is unavailable.
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": ".",
+    "paths": { "express": ["./test/shim/express.ts"] }
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}
